@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Hernandez",
+    "age": 108,
+    "address": {
+        "street": "Teresa Turnpike",
+        "city": "West Christopherhaven",
+        "state": "Mississippi",
+        "zip": "27329"
+    },
+    "contact": {
+        "phone": "+1-803-605-3343",
+        "servicePhone": "800208116"
+    },
+    "birthday": "1917-17-09",
+    "ip": "7.131.150.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Really game class room value. Base relationship trouble bed physical wall. Cultural ahead contain dog may.\nAnother other cell respond short. Result beautiful program beautiful choice particular.",
+        "bio": "Majority magazine hospital off he onto fall. Remember according cut walk above wife. Pretty your center light design. Sing activity when attorney."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
