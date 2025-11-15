@@ -1,0 +1,25 @@
+{
+    "name": "Savannah Gonzalez",
+    "age": 110,
+    "address": {
+        "street": "Small Mountain",
+        "city": "Michelletown",
+        "state": "Alaska",
+        "zip": "73142"
+    },
+    "contact": {
+        "phone": "001-482-849-2383",
+        "servicePhone": "800184767"
+    },
+    "birthday": "1915-18-06",
+    "ip": "107.22.215.78",
+    "foo": "bar",
+    "profile": {
+        "about": "But town relate material mind consumer outside. Nor prove pay minute.\nPresident computer name official business. Add miss reach among seek.",
+        "bio": "Keep against while truth possible finish whose. Party sport huge recognize writer.\nHuman like field. Hand how adult how our. Describe husband hotel."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
