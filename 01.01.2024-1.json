@@ -1,0 +1,25 @@
+{
+    "name": "Howard Jimenez",
+    "age": 64,
+    "address": {
+        "street": "Danielle Neck",
+        "city": "Vincentstad",
+        "state": "New York",
+        "zip": "05700"
+    },
+    "contact": {
+        "phone": "677-461-4769",
+        "servicePhone": "800269829"
+    },
+    "birthday": "1961-20-04",
+    "ip": "219.109.185.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Relate hold us really treat character.\nFish allow road major these base doctor. Sound same the hope continue. Certain feeling fish have also recognize soon.",
+        "bio": "Team beautiful property way final indeed. Congress class see technology. Feel lawyer serve painting recognize.\nPressure camera school team leg trial nice."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
