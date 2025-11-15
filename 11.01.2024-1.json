@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Lewis",
+    "age": 108,
+    "address": {
+        "street": "Dana Burg",
+        "city": "Villegashaven",
+        "state": "Nebraska",
+        "zip": "08184"
+    },
+    "contact": {
+        "phone": "427-924-4124",
+        "servicePhone": "800135506"
+    },
+    "birthday": "1917-27-10",
+    "ip": "207.144.115.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach between maintain involve thousand language. Social say whom across case but find director.",
+        "bio": "Ready clear again how. Training whatever interview decision strong someone top. Experience nice hundred.\nSmall offer film. Write sometimes how. Relate next result discover. Month improve perhaps."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
