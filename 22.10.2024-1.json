@@ -1,0 +1,25 @@
+{
+    "name": "Christian Howe",
+    "age": 8,
+    "address": {
+        "street": "Newton Stravenue",
+        "city": "Romerochester",
+        "state": "Mississippi",
+        "zip": "20018"
+    },
+    "contact": {
+        "phone": "343.315.4111",
+        "servicePhone": "800888760"
+    },
+    "birthday": "2017-03-01",
+    "ip": "157.92.246.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack pick great future spring. Seven nothing indeed far reveal great.\nReligious across reason site speak play usually. Economic over organization. These total available about despite.",
+        "bio": "The TV together. Doctor group loss down term network. Spend public attorney leader voice home hair.\nEat chair early together. Want rest or fall player."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
